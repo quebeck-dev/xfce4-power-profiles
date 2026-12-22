@@ -32,16 +32,13 @@ This project was inspired by [AurelienDuval6/xfce4-power-profiles-plugin](https:
 
 ## Requirements
 
+To use the plugin, the machine needs:
+
 - XFCE 4.18 or later (panel plugin API 2.0)
 - GTK 3
 - `power-profiles-daemon`
-- A C compiler, `pkg-config`, GTK 3 development files, and the XFCE panel development files
 
-On Debian or Ubuntu:
-
-```bash
-sudo apt install build-essential pkg-config libgtk-3-dev libxfce4panel-2.0-dev power-profiles-daemon
-```
+A compiler and development packages are needed only when building from source. They are not needed to install the `.deb`.
 
 ## Install a Debian package
 
@@ -52,7 +49,7 @@ sudo apt install ./xfce4-power-profiles_0.1.0-1_amd64_trixie.deb
 xfce4-panel -r
 ```
 
-Use the `bookworm` package on Debian 12. The package installs the plugin for every user. It does not add the button to the panel. Right-click the panel, choose **Panel → Add New Items**, and add **Power Profiles**.
+Use the `bookworm` package on Debian 12. `apt` installs the runtime dependencies, including `power-profiles-daemon` if it is missing. The package installs the plugin for every user. It does not add the button to the panel. Right-click the panel, choose **Panel → Add New Items**, and add **Power Profiles**.
 
 If this plugin was previously installed under `~/.local`, remove that copy first so the panel does not load the older build:
 
@@ -61,6 +58,12 @@ make uninstall
 ```
 
 ## Build and install
+
+Building from source needs a C compiler, `pkg-config`, GTK 3 development files, and the XFCE panel development files. On Debian or Ubuntu:
+
+```bash
+sudo apt install build-essential pkg-config libgtk-3-dev libxfce4panel-2.0-dev
+```
 
 The default install is for the current user, under `~/.local`:
 
