@@ -1,0 +1,23 @@
+Source: xfce4-power-profiles
+Section: xfce
+Priority: optional
+Maintainer: quebeck-dev <369293044+quebeck-dev@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13),
+               gcc,
+               pkg-config,
+               libgtk-3-dev,
+               libxfce4panel-2.0-dev
+Standards-Version: 4.7.0
+Homepage: https://github.com/quebeck-dev/xfce4-power-profiles
+Rules-Requires-Root: no
+
+Package: xfce4-power-profiles
+Architecture: any
+Depends: ${shlibs:Depends},
+         ${misc:Depends},
+         xfce4-panel,
+         power-profiles-daemon
+Description: XFCE panel plugin for power profiles
+ Shows the current power profile on the XFCE panel and switches it.
+ Left-click cycles Power Saver, Balanced, and Performance. Right-click
+ opens the profile menu and the usual panel actions.

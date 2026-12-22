@@ -1,0 +1,8 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: xfce4-power-profiles
+Source: https://github.com/quebeck-dev/xfce4-power-profiles
+
+Files: *
+Copyright: 2026 quebeck-dev
+License: LicenseRef-All-rights-reserved
+ All rights reserved. No license has been granted for redistribution yet.

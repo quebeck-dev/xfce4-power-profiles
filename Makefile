@@ -34,12 +34,12 @@ libpowerprofiles.so: src/plugin.c src/icon.c src/icon.h
 	$(CC) -shared -fPIC $(CPPFLAGS) $(CFLAGS) -o $@ src/plugin.c src/icon.c $(LIBS)
 
 install: libpowerprofiles.so powerprofiles.desktop
-	install -d $(PLUGIN_LIB) $(PLUGIN_DATA)
-	install -m 755 libpowerprofiles.so $(PLUGIN_LIB)/libpowerprofiles.so
-	install -m 644 powerprofiles.desktop $(PLUGIN_DATA)/powerprofiles.desktop
+	install -d $(DESTDIR)$(PLUGIN_LIB) $(DESTDIR)$(PLUGIN_DATA)
+	install -m 755 libpowerprofiles.so $(DESTDIR)$(PLUGIN_LIB)/libpowerprofiles.so
+	install -m 644 powerprofiles.desktop $(DESTDIR)$(PLUGIN_DATA)/powerprofiles.desktop
 
 uninstall:
-	rm -f $(PLUGIN_LIB)/libpowerprofiles.so $(PLUGIN_DATA)/powerprofiles.desktop
+	rm -f $(DESTDIR)$(PLUGIN_LIB)/libpowerprofiles.so $(DESTDIR)$(PLUGIN_DATA)/powerprofiles.desktop
 
 clean:
 	rm -f libpowerprofiles.so

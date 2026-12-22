@@ -29,6 +29,23 @@ On Debian or Ubuntu:
 sudo apt install build-essential pkg-config libgtk-3-dev libxfce4panel-2.0-dev power-profiles-daemon
 ```
 
+## Install a Debian package
+
+GitHub Actions builds `.deb` packages for Debian 12 and Debian 13 on amd64. When a GitHub release is published, those packages are attached to it. Download the package for your release, then install it:
+
+```bash
+sudo apt install ./xfce4-power-profiles_0.1.0-1_amd64_trixie.deb
+xfce4-panel -r
+```
+
+Use the `bookworm` package on Debian 12. The package installs the plugin for every user. It does not add the button to the panel. Right-click the panel, choose **Panel → Add New Items**, and add **Power Profiles**.
+
+If this plugin was previously installed under `~/.local`, remove that copy first so the panel does not load the older build:
+
+```bash
+make uninstall
+```
+
 ## Build and install
 
 The default install is for the current user, under `~/.local`:
