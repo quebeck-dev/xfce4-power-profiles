@@ -12,6 +12,20 @@ Left-click cycles the profile. Right-click opens the profile list together with 
 
 This plugin talks to `power-profiles-daemon` over D-Bus (`net.hadess.PowerProfiles`).
 
+## Screenshots
+
+The panel button, with the abbreviation shown:
+
+![Power profile button on the XFCE panel](screenshots/panel.png)
+
+Power Saver, Balanced, and Performance:
+
+![Sav, Bal, and Per profile buttons](screenshots/profiles.png)
+
+Right-click opens the profile menu and the panel actions:
+
+![Right-click menu for the power profiles plugin](screenshots/menu.png)
+
 ## Inspiration
 
 This project was inspired by [AurelienDuval6/xfce4-power-profiles-plugin](https://github.com/AurelienDuval6/xfce4-power-profiles-plugin), an XFCE panel plugin for the same power profiles. That plugin uses a battery icon and a slider. This one is a separate implementation with a colored icon, click-to-cycle, and a right-click menu.
