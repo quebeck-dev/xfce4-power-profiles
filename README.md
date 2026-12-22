@@ -45,7 +45,7 @@ sudo apt install build-essential pkg-config libgtk-3-dev libxfce4panel-2.0-dev p
 
 ## Install a Debian package
 
-GitHub Actions builds `.deb` packages for Debian 12 and Debian 13 on amd64. When a GitHub release is published, those packages are attached to it. Download the package for your release, then install it:
+GitHub Actions builds `.deb` packages for Debian 12 and Debian 13 on amd64. Each version tag publishes a GitHub release with those packages attached. Download the package for your Debian release, then install it:
 
 ```bash
 sudo apt install ./xfce4-power-profiles_0.1.0-1_amd64_trixie.deb
