@@ -1,0 +1,10 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Power Profiles
+Comment=Show the current power profile and switch it
+Icon=preferences-system-power
+X-XFCE-Internal=FALSE
+X-XFCE-Module=powerprofiles
+X-XFCE-API=2.0
+X-XFCE-Unique=TRUE
